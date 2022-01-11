@@ -6,9 +6,9 @@ You can find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
 ![VTL Logo](https://imgur.com/bWUmlot.png)
 
 Here, you'll find all the information you need to set up VTL on your server:
-1. Installing the plugin
-2. Permissions & Commands
-3. Configuration
+1. [Installing the plugin](https://github.com/PretzelJohn/VillagerTradeLimiter/wiki/1.-Installing-the-plugin)
+2. [Permissions & Commands](https://github.com/PretzelJohn/VillagerTradeLimiter/wiki/2.-Permissions-&-Commands)
+3. [Configuration](https://github.com/PretzelJohn/VillagerTradeLimiter/wiki/3.-Configuration)
 
 ***
 
