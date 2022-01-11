@@ -1,6 +1,6 @@
 # Welcome to the **VillagerTradeLimiter (VTL)** wiki!
 
-![VTL Logo](https://imgur.com/a/qF2pA5D)
+![VTL Logo](https://imgur.com/aJW5Tn2.png)
 
 Find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
 
