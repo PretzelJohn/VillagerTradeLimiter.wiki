@@ -9,4 +9,4 @@ Here, you'll find all the information you need to set up VTL on your server:
 2. Permissions
 3. Commands
 4. Configuration
-5. Support
+5. [Support](https://github.com/PretzelJohn/VillagerTradeLimiter/wiki/5.-Support)
