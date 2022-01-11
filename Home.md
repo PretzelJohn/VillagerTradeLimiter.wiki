@@ -1,4 +1,4 @@
-# Welcome to the **VillagerTradeLimiter (VTL)** wiki!
+# **VillagerTradeLimiter (VTL)** Wiki Overview
 Find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
 
 ![VTL Logo](https://imgur.com/bWUmlot.png)
