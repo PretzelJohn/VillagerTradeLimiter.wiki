@@ -1,1 +1,0 @@
-![VTL Logo](https://imgur.com/aJW5Tn2.png)
