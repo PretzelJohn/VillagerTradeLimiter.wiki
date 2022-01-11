@@ -1,5 +1,5 @@
-Wiki Overview
-Welcome to the VillagerTradeLimiter (VTL) wiki! You can find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
+## Welcome to the VillagerTradeLimiter (VTL) wiki!
+You can find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
 
 ![VTL Logo](https://imgur.com/bWUmlot.png)
 
