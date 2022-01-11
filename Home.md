@@ -1,7 +1,7 @@
 # Welcome to the **VillagerTradeLimiter (VTL)** wiki!
 Find this plugin on [Spigot](https://www.spigotmc.org/resources/87210/)!
 
-![VTL Logo](https://imgur.com/aJW5Tn2.png)
+![VTL Logo](https://imgur.com/bWUmlot.png)
 
 Here, you'll find all the information you need to set up VTL on your server:
 1. Installing the plugin
